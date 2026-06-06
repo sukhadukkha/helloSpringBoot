@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<footer th:fragment="studentFooter" class="container mt-5 mb-4">
+    <div class="bg-white rounded-3 shadow-sm border px-3 py-2 text-center small text-muted">
+        <p class="mb-1">학번: <strong>2191061</strong> │ 성명: <strong>박지호</strong></p>
+        <p class="mb-0" th:text="${'실습 수행: ' + #temporals.format(#temporals.createNow(), 'yyyy-MM-dd HH:mm:ss')}"></p>
+    </div>
+</footer>
+</body>
+</html>
